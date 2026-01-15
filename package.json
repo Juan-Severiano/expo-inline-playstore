@@ -1,0 +1,43 @@
+{
+  "name": "expo-inline-playstore",
+  "version": "0.1.0",
+  "description": "This modules implements on Expo and React Native applications the possibility of open the native sheet of play store into their applications, for Update or Install apps. Simmilar what happens into Youtube",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "scripts": {
+    "build": "expo-module build",
+    "clean": "expo-module clean",
+    "lint": "expo-module lint",
+    "test": "expo-module test",
+    "prepare": "expo-module prepare",
+    "prepublishOnly": "expo-module prepublishOnly",
+    "expo-module": "expo-module",
+    "open:ios": "xed example/ios",
+    "open:android": "open -a \"Android Studio\" example/android"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "expo-inline-playstore",
+    "ExpoInlinePlaystore"
+  ],
+  "repository": "https://github.com/Juan-Severiano/expo-inline-playstore",
+  "bugs": {
+    "url": "https://github.com/Juan-Severiano/expo-inline-playstore/issues"
+  },
+  "author": "Francisco Juan <juansoussev@gmail.com> (Juan-Severiano)",
+  "license": "MIT",
+  "homepage": "https://github.com/Juan-Severiano/expo-inline-playstore#readme",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/react": "~19.1.0",
+    "expo-module-scripts": "^5.0.8",
+    "expo": "^54.0.27",
+    "react-native": "0.81.5"
+  },
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}

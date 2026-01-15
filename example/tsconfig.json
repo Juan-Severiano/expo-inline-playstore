@@ -1,0 +1,10 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "expo-inline-playstore": ["../src/index"],
+      "expo-inline-playstore/*": ["../src/*"]
+    }
+  }
+}
